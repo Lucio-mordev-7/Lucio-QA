@@ -43,4 +43,4 @@ More projects coming soon.
 ## 📫 Contact
 
 * LinkedIn: 
-* Email: lucio.QA@gmail.com
+* Email: qa.luciomorales@gmail.com
