@@ -1,46 +1,51 @@
 # Hi, I'm Lucio 👋
 
-### QA Analyst | Software Engineering Student | API Testing, SQL & Automation (JS/TS)
+**Software Engineering Student | Full Stack Web Developer**
 
-I'm a Software Engineering student currently building my skills in **Quality Assurance and Software Testing**.
+I'm a Software Engineering student and I really enjoy solving problems and building things. 
 
-I'm interested in understanding how software works, finding issues, and improving software quality through testing and automation.
+I focus on full-stack web development, combining frontend and backend technologies with software engineering principles to build well-structured applications.
 
-## 🧪 What I'm Learning
-Test Case Design
-Functional Testing
-API Testing
-Database Testing
-Test Automation
-Bug Reporting
+### What I bring to a project
 
-## 🛠️ Tools & Technologies
+- **Software Design:** Object-oriented programming, clean code, design patterns, and modular architectures.
+- **Backend Development:** REST API design, business logic implementation, data modeling, and database integration.
+- **Frontend Development:** Building responsive, reusable, and maintainable user interfaces.
+- **Database Management:** Relational database design, SQL queries, and data persistence.
+- **Software Quality:** Testing, debugging, code quality, and continuous integration.
+- **Problem Solving:** Analytical thinking, technical decision-making, and translating requirements into software solutions.
 
-* TypeScript
-* SQL
-* Postman
-* Git
-* GitHub
+### Tech Stack
 
-## 📂 QA Projects
+**Frontend**
+- React
+- TypeScript
+- HTML5 & CSS3
 
-I'm currently building projects to practice and demonstrate my skills in:
+**Backend**
+- Node.js
+- REST APIs
 
-* API Testing
-* SQL
-* Test Automation
-* Software Testing
+**Databases**
+- SQL
+- Relational Database Design
 
-More projects coming soon.
+**Tools & Practices**
+- Git & GitHub
+- Docker
+- CI/CD
+- Object-Oriented Programming
+- Software Architecture
+- Automated Testing
 
-## 🎓 About Me
+### Currently
 
-* 🎓 Software Engineering Student
-* 🔍 Interested in QA and Software Testing
-* 💻 Currently learning automation with JavaScript / TypeScript
-* 🚀 Building my QA portfolio step by step
+- Strengthening my software engineering foundations.
+- Building full-stack applications with an emphasis on architecture and maintainability.
+- Exploring software testing, automation, and DevOps practices.
 
-## 📫 Contact
+### Let's Connect
 
-* LinkedIn: 
-* Email: qa.luciomorales@gmail.com
+I'm always interested in collaborating on projects, learning from other developers, and exploring new opportunities.
+
+[LinkedIn](https://www.linkedin.com/in/lucio-morales/) 
